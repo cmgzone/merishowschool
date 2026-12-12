@@ -86,6 +86,13 @@ export default function AnnouncementBar() {
             ·
           </span>
           <span>Open Week, 14–19 December</span>
+          <span aria-hidden="true" className="mx-1.5 text-brand-gold">
+            ·
+          </span>
+          <span className="sm:hidden">Admissions ongoing: CBE &amp; Form 4</span>
+          <span className="hidden sm:inline">
+            Admissions ongoing for CBE and Form 4
+          </span>
           <Link
             href={OPEN_WEEK_HREF}
             className="ml-1.5 inline-flex items-center gap-1 whitespace-nowrap rounded-sm font-bold text-brand-gold underline decoration-brand-gold/60 underline-offset-2 transition hover:text-white hover:decoration-white focus:outline-none focus:ring-2 focus:ring-brand-gold sm:ml-2"
